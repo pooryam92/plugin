@@ -1,6 +1,6 @@
 # Vim Coach — Agent Guide
 
-**Stack:** IntelliJ `2026.1.3` · Kotlin JVM `21` · Gradle `9.8.0`
+**Stack:** IntelliJ `2026.1.5.3` · Kotlin JVM `21` · Gradle `9.9.4`
 
 **Rules**
 - Always write or update tests when adding or changing behavior.
