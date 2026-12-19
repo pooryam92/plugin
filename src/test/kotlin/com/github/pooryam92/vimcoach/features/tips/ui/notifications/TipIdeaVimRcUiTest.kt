@@ -98,6 +98,25 @@ class TipIdeaVimRcUiTest : BasePlatformTestCase() {
         assertEquals(2, editor!!.caretModel.logicalPosition.line)
     }
 
+    fun testApplyOpensTheVimRcAtTheAppendedBlockWhenAnotherFileIsSelected() {
+        myFixture.configureByText("other.txt", "unrelated")
+        val path = tempVimRc("set number\nset ignorecase")
+        val tip = vimTip("surround", listOf("details"), config = TipConfig(lines = listOf("set surround")))
+        val sut = sut(findService = { service(path) })
+
+        sut.getAction(tip)!!.invoke()
+
+        val editor = FileEditorManager.getInstance(project).selectedTextEditor!!
+        assertEquals(path, editor.virtualFile?.toNioPath())
+        assertEquals(2, editor.caretModel.logicalPosition.line)
+        assertEquals(0, editor.caretModel.logicalPosition.column)
+        val start = editor.document.getLineStartOffset(2)
+        val end = editor.document.getLineEndOffset(3)
+        assertTrue("The stamp and mapping should be highlighted together", editor.markupModel.allHighlighters.any {
+            it.startOffset == start && it.endOffset == end
+        })
+    }
+
     fun testReloadCallbackInvokedAndReloadNotificationShownOnReloadButtonClick() {
         val shownNotifications = captureProjectNotifications()
         val tip = vimTip("surround", listOf("details"), config = TipConfig(lines = listOf("set surround")))

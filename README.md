@@ -55,6 +55,12 @@ For periodic-tip testing, development mode also supports the JVM property `vimco
 
 To point the plugin at an alternative remote tip source (for example a beta branch) without rebuilding, set the `vimcoach.tip.remote.url` JVM option via `Help | Edit Custom VM Options` and restart the IDE. When unset, tips load from the default GitHub source.
 
+### Checking IDE compatibility
+
+Run `./gradlew verifyPlugin` to check the packaged plugin against the recommended IntelliJ IDEA builds. CI also fails on compatibility warnings and uses of deprecated, scheduled-for-removal, experimental, or internal APIs. The detailed reports are in `build/reports/pluginVerifier` and the `pluginVerifier-result` workflow artifact.
+
+Run `./gradlew uiTest` separately to exercise editor navigation, notifications, and settings in the headless IDE.
+
 ## Contributing
 
 Contributions are welcome! Feel free to submit issues or pull requests.

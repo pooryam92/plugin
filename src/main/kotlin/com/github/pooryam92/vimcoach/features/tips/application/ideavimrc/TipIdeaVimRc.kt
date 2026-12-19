@@ -13,6 +13,7 @@ import com.intellij.openapi.editor.colors.EditorColors
 import com.intellij.openapi.editor.markup.RangeHighlighter
 import com.intellij.openapi.fileEditor.FileEditorManager
 import com.intellij.openapi.fileEditor.OpenFileDescriptor
+import com.intellij.openapi.fileEditor.TextEditor
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.vfs.LocalFileSystem
 import com.intellij.util.concurrency.AppExecutorUtil
@@ -119,7 +120,9 @@ class TipIdeaVimRc(
     private fun openIdeaVimRcAtLine(path: Path, startLine: Int, lineCount: Int): Editor? {
         val virtualFile = LocalFileSystem.getInstance().refreshAndFindFileByNioFile(path) ?: return null
         val descriptor = OpenFileDescriptor(project, virtualFile, startLine, 0)
-        val editor = FileEditorManager.getInstance(project).openTextEditor(descriptor, true) ?: return null
+        if (!descriptor.navigateInEditor(project, true)) return null
+        val fileEditor = FileEditorManager.getInstance(project).getSelectedEditor(virtualFile)
+        val editor = (fileEditor as? TextEditor)?.editor ?: return null
         highlightAppendedLines(editor, startLine, lineCount)
         return editor
     }

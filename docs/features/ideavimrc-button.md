@@ -40,7 +40,7 @@ sequenceDiagram
     participant FIND as FindIdeaVimRc
     participant VFS as LocalFileSystem / VirtualFile
     participant DOC as FileDocumentManager / Document
-    participant ED as FileEditorManager
+    participant ED as IntelliJ editor
     participant HM as HighlightManager
     participant N as TipNotifier
     participant AM as ActionManager
@@ -63,7 +63,7 @@ sequenceDiagram
     ADD-->>IV: Result.Added / AlreadyPresent / Failed
 
     alt Added
-        IV->>ED: openTextEditor at startLine
+        IV->>ED: navigate to startLine and get the file’s text editor
         IV->>HM: addRangeHighlight (flash added lines)
         IV->>N: showAddedToIdeaVimRc(onReload)
         opt IdeaVim reload action registered
@@ -72,7 +72,7 @@ sequenceDiagram
             IV->>N: showReloadedIdeaVimRc()
         end
     else AlreadyPresent
-        IV->>ED: openTextEditor at startLine
+        IV->>ED: navigate to startLine and get the file’s text editor
         IV->>HM: addRangeHighlight (flash existing lines)
         IV->>N: showAlreadyInIdeaVimRc()
     else NoVimRc
