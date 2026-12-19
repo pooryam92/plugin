@@ -74,11 +74,10 @@
         "files",
         "cmdline"
       ],
-      "summary": "Save a copy with :w {file}",
+      "summary": "Save all files :wa",
       "details": [
-        ":w bak.kt writes a copy as bak.kt",
-        "You keep editing the original",
-        ":w! overwrites a file that exists"
+        ":wa runs the IDE's Save All",
+        ":w does too, unless ideawrite=file"
       ]
     },
     {
@@ -86,11 +85,13 @@
         "files",
         "cmdline"
       ],
-      "summary": "Save all files :wa",
+      "summary": "Save a copy with :w {file}",
       "details": [
-        ":wa runs the IDE's Save All",
-        ":w does too, unless ideawrite=file"
-      ]
+        ":w bak.kt writes a copy as bak.kt",
+        "You keep editing the original",
+        ":w! overwrites a file that exists"
+      ],
+      "advanced": true
     },
     {
       "category": [
@@ -136,7 +137,30 @@
         ":qa!, :wqa and :xa do the same",
         "The IDE stays open, edits kept"
       ],
-      "mnemonic": "quit all"
+      "mnemonic": "quit all",
+      "advanced": true
+    },
+    {
+      "category": [
+        "files"
+      ],
+      "summary": "Show the full file path 1 Ctrl-g",
+      "details": [
+        "Tells two index.ts tabs apart",
+        "Ctrl-g alone shows a shorter name"
+      ]
+    },
+    {
+      "category": [
+        "files",
+        "ideavim"
+      ],
+      "summary": "Practice in a scratch file :enew",
+      "details": [
+        ":enew opens a blank IDE scratch file",
+        "Try any tip there, nothing at risk",
+        ":vnew opens one in a split beside"
+      ]
     }
   ]
 }

@@ -146,7 +146,8 @@
         "lines": [
           "set visualbell"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -183,7 +184,8 @@
         "lines": [
           "set ideaeditor+=chat"
         ]
-      }
+      },
+      "advanced": true
     }
   ]
 }

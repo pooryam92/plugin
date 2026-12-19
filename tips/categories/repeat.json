@@ -5,10 +5,11 @@
         "repeat",
         "editing"
       ],
-      "summary": "Repeat last change with .",
+      "summary": "Repeat an edit with .",
       "details": [
-        "Replays the last edit at the cursor",
-        "Counts work, e.g. 3. repeats 3x"
+        "On a long line, 2x deletes two chars",
+        ". deletes two more at the cursor",
+        "3. sets a new count and deletes three"
       ]
     },
     {
@@ -54,9 +55,9 @@
       ],
       "summary": "Record a macro qa, replay @a",
       "details": [
-        "qa records, do edits, q stops",
-        "@a replays it, @@ repeats",
-        "10@a replays it ten times"
+        "Press qa, then I, type //, press Esc",
+        "Press j, then q to stop recording",
+        "10@a comments the next ten lines"
       ]
     },
     {
@@ -94,6 +95,18 @@
       ],
       "mnemonic": "@ play, : last command",
       "advanced": true
+    },
+    {
+      "category": [
+        "repeat",
+        "editing"
+      ],
+      "summary": "Repeat a change on the next line",
+      "details": [
+        "On a list of names, press I",
+        "Type val and a space, then Esc",
+        "j. adds the same prefix one line down"
+      ]
     }
   ]
 }

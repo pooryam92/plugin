@@ -24,7 +24,8 @@ list below.
   Match the siblings you're landing beside rather than scoring the tip alone.
 - **`plugins` stays low** — needing a `config` block is *itself* the opt-in, so
   a plugin's headline move is normal even when its concept is deep (YankRing's
-  paste-cycling, `ysiw)`, `gcc`, `dam`). Tag only secondary or niche moves —
+  paste-cycling, `ysiw)`, `gcc`, `dam`, sneak's `s`, vim-signature's `ma`,
+  `yae`, `dac` — all re-tagged once and reverted). Tag only secondary or niche moves —
   `ysiwf`, `gciw`, `cxiw`, `:S`, `cin)`, `]=`/`]+` indent hops. Also tag a
   plugin whose headline move only re-keys a built-in the reader already has —
   clever-f's `f` again does what `;` does (user call).

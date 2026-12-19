@@ -27,6 +27,21 @@ word cw / dw`) may keep two operators. (plugin: vim-exchange)
 so the slash shows only `i` vs `a`; name the other operators in a detail.
 (plugin: argtextobj)
 
+### State the outcome and its key — no question, no `Map X to` lead
+
+❌ `"summary": "Optional mapping for errors ]e / [e"` · `["Try :action GotoNextError", "Map ]e for next, [e for previous", …]`
+✅ `"summary": "Jump between errors ]e / [e"` · `["Stops on warnings too", "Then Alt-Enter offers a quick fix"]`
+
+❌ `"summary": "Lost your copy after a delete?"`
+✅ `"summary": "Paste your yank after a delete \"0p"`
+
+*Why:* a review pass rewrote every action-map tip as `Map X to …` with a `Try
+:action …` first line, and turned some summaries into questions. Both broke
+consistency with the rest of the corpus. The `config` button already shows the
+key needs setup, the same way an `Enable vim-surround` button does for a
+plugin tip. A question summary loses the key the reader could press. Both were
+reverted to outcome + key.
+
 ### Join symbol pairs with `and` — a slash between glyphs is a pileup
 
 ❌ `"summary": "Move by paragraphs { / }"`

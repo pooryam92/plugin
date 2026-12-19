@@ -30,11 +30,11 @@
         "editing",
         "repeat"
       ],
-      "summary": "Rename a word across a file",
+      "summary": "Replace matches one at a time cgn",
       "details": [
-        "* picks the word, cgn changes it",
-        "Type the new word, press Esc",
-        "Then . fixes each next copy"
+        "On foo, * jumps to the next foo",
+        "Press cgn, type bar, then Esc",
+        ". changes the next foo too"
       ]
     },
     {
@@ -217,6 +217,29 @@
       "details": [
         ":v/foo/d deletes lines lacking foo",
         "What's left: only the foo lines"
+      ],
+      "advanced": true
+    },
+    {
+      "category": [
+        "pattern"
+      ],
+      "summary": "Clear search highlights with :noh",
+      "details": [
+        "Hides them until your next search",
+        "n still jumps to the next match"
+      ]
+    },
+    {
+      "category": [
+        "pattern",
+        "navigation"
+      ],
+      "summary": "Find part of a name with g*",
+      "details": [
+        "On user, * finds the next whole user",
+        "g* also finds userId and users",
+        "g# searches backward"
       ],
       "advanced": true
     }

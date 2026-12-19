@@ -8,7 +8,8 @@
       "details": [
         "Reverts the last-changed line",
         "Press U again to redo it"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [
@@ -83,7 +84,8 @@
         "cis changes the current sentence",
         "cas includes the trailing space",
         "Pairs with any operator — d, y"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [
@@ -162,10 +164,11 @@
         "editing",
         "cmdline"
       ],
-      "summary": "Bulk-edit lines with :normal",
+      "summary": "Append to each selected line :normal",
       "details": [
-        ":%normal A; appends ; to every line",
-        "Select lines first to limit it"
+        "Vjj selects three lines, then press :",
+        "Keep the range and type normal A,",
+        "Enter adds a comma to each line"
       ],
       "advanced": true
     },

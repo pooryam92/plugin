@@ -65,7 +65,7 @@ list below. Open the other companions only when their need comes up:
   "summary": "Make a word camelCase crc",
   "details": ["crc turns foo_bar into fooBar", "Cursor can sit anywhere in the word"],
   "mnemonic": "coerce case",
-  "config": { "name": "Install vim-abolish", "lines": ["Plug 'tpope/vim-abolish'"] }
+  "config": { "name": "Enable vim-abolish", "lines": ["Plug 'tpope/vim-abolish'"] }
 }
 ```
 

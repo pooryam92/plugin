@@ -57,11 +57,11 @@
       "category": [
         "registers"
       ],
-      "summary": "Use the yank register \"0",
+      "summary": "Paste your yank after a delete \"0p",
       "details": [
-        "Yank text, then delete something",
-        "p now pastes the delete instead",
-        "\"0p still pastes what you yanked"
+        "Copy with yiw, then delete with dd",
+        "p now pastes the deleted line",
+        "\"0p still pastes your word"
       ]
     },
     {

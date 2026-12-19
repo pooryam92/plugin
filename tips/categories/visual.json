@@ -124,23 +124,11 @@
         "visual",
         "editing"
       ],
-      "summary": "Shift a selection > and <",
+      "summary": "Indent a selection > and <",
       "details": [
         "> indents, < outdents",
-        "Then press . to repeat"
-      ],
-      "mode": "visual"
-    },
-    {
-      "category": [
-        "visual",
-        "editing"
-      ],
-      "summary": "Keep selection after shift >gv",
-      "details": [
-        "> on a selection drops it",
-        ">gv indents and reselects",
-        "<gv does the same outdenting"
+        "Press . to indent again",
+        "gv reselects the lines"
       ],
       "mode": "visual"
     },
@@ -215,6 +203,29 @@
         "Enter edits only the selected lines"
       ],
       "mode": "visual"
+    },
+    {
+      "category": [
+        "visual",
+        "editing"
+      ],
+      "summary": "Preview an edit with vi(",
+      "details": [
+        "Inside send(user, id), press vi(",
+        "Check the highlighted arguments",
+        "c changes, y copies, Esc cancels"
+      ]
+    },
+    {
+      "category": [
+        "visual",
+        "ideavim"
+      ],
+      "summary": "Start a block selection Ctrl-q",
+      "details": [
+        "Does the same as Ctrl-v",
+        "Use it when Ctrl-v pastes instead"
+      ]
     }
   ]
 }

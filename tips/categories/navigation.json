@@ -28,9 +28,9 @@
       ],
       "summary": "Move by words w / b / e",
       "details": [
-        "w next word start",
-        "b previous word start",
-        "e moves to end of word"
+        "Start on the v in val count = 1",
+        "w goes to c, then e to the last t",
+        "b goes back to the start of count"
       ]
     },
     {
@@ -48,11 +48,11 @@
       "category": [
         "navigation"
       ],
-      "summary": "Move by big WORDs W / B / E",
+      "summary": "Move past punctuation with W",
       "details": [
-        "W next WORD, B back, E to end",
-        "A WORD is split only on spaces",
-        "W hops over foo.bar() in one go"
+        "Start on the u in user.id + 1",
+        "w lands on the dot, W on the +",
+        "W splits on whitespace"
       ]
     },
     {
@@ -148,7 +148,8 @@
       "details": [
         "50% jumps halfway down the file",
         "10% jumps near the top"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [
@@ -204,7 +205,8 @@
         "( jumps back a sentence",
         ") jumps forward a sentence",
         "d) deletes the rest of a sentence"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [
@@ -378,10 +380,23 @@
         "navigation",
         "ideavim"
       ],
-      "summary": "Go to definition and back Ctrl-]",
+      "summary": "Follow nested calls with Ctrl-]",
       "details": [
-        "Ctrl-t returns to where you jumped",
-        "Even after moving around there"
+        "On a method name, press Ctrl-]",
+        "Repeat on a call inside that method",
+        "Ctrl-t walks back one call at a time"
+      ]
+    },
+    {
+      "category": [
+        "navigation",
+        "ideavim"
+      ],
+      "summary": "Back to the call site Ctrl-t",
+      "details": [
+        "Press gd on a call, then /return Enter",
+        "Ctrl-t skips straight back to the call",
+        "Ctrl-o would stop at each jump first"
       ]
     },
     {
@@ -435,7 +450,8 @@
       "details": [
         "Ctrl-e scrolls down one line",
         "Ctrl-y scrolls up one line"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [
@@ -491,8 +507,8 @@
       ],
       "summary": "Toggle a fold with za",
       "details": [
-        "Opens it if closed, closes if open",
-        "One key covers most fold work"
+        "On a folded method, za opens it",
+        "Press za again to close it"
       ]
     },
     {

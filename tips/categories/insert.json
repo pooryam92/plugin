@@ -51,7 +51,8 @@
       "details": [
         "Press 80i, type -, press Esc",
         "You get a line of 80 dashes"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [

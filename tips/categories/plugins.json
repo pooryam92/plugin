@@ -12,7 +12,7 @@
         "Then c, type bar, Esc — all to bar"
       ],
       "config": {
-        "name": "Install multiple-cursors",
+        "name": "Enable multiple-cursors",
         "lines": [
           "Plug 'terryma/vim-multiple-cursors'",
           "nmap <C-n> <Plug>NextWholeOccurrence",
@@ -32,7 +32,7 @@
         "Then c, type bar, Esc — all to bar"
       ],
       "config": {
-        "name": "Install multiple-cursors",
+        "name": "Enable multiple-cursors",
         "lines": [
           "Plug 'terryma/vim-multiple-cursors'",
           "nmap <A-n> <Plug>AllWholeOccurrences"
@@ -51,7 +51,7 @@
         "Takes any motion, like ysip)"
       ],
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
@@ -68,11 +68,12 @@
         "Any non-letter works, like yss*"
       ],
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -86,7 +87,7 @@
         "Move to the next one, . repeats it"
       ],
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
@@ -104,7 +105,7 @@
       ],
       "mnemonic": "delete surround",
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
@@ -121,7 +122,7 @@
         "S) wraps in ( ), S<em> in <em> tags"
       ],
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
@@ -140,11 +141,12 @@
       ],
       "mnemonic": "you surround inner word tag",
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -158,11 +160,12 @@
       ],
       "mnemonic": "change surrounding tag",
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -176,11 +179,12 @@
       ],
       "mnemonic": "delete surround tag",
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -195,7 +199,7 @@
       "mnemonic": "you surround inner word function",
       "advanced": true,
       "config": {
-        "name": "Install vim-surround",
+        "name": "Enable vim-surround",
         "lines": [
           "Plug 'tpope/vim-surround'"
         ]
@@ -214,7 +218,7 @@
       ],
       "mnemonic": "go comment",
       "config": {
-        "name": "Install vim-commentary",
+        "name": "Enable vim-commentary",
         "lines": [
           "Plug 'tpope/vim-commentary'"
         ]
@@ -231,11 +235,12 @@
         "Every line in it is uncommented"
       ],
       "config": {
-        "name": "Install vim-commentary",
+        "name": "Enable vim-commentary",
         "lines": [
           "Plug 'tpope/vim-commentary'"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -249,7 +254,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install vim-commentary",
+        "name": "Enable vim-commentary",
         "lines": [
           "Plug 'tpope/vim-commentary'"
         ]
@@ -266,11 +271,12 @@
         "All its lines go, /** */ docs too"
       ],
       "config": {
-        "name": "Install vim-commentary",
+        "name": "Enable vim-commentary",
         "lines": [
           "Plug 'tpope/vim-commentary'"
         ]
-      }
+      },
+      "advanced": true
     },
     {
       "category": [
@@ -283,7 +289,7 @@
         "Confirms exactly what was copied"
       ],
       "config": {
-        "name": "Install vim-highlightedyank",
+        "name": "Enable vim-highlightedyank",
         "lines": [
           "Plug 'machakann/vim-highlightedyank'"
         ]
@@ -301,7 +307,7 @@
         "Any motion works, e.g. grr a line"
       ],
       "config": {
-        "name": "Install ReplaceWithRegister",
+        "name": "Enable ReplaceWithRegister",
         "lines": [
           "Plug 'vim-scripts/ReplaceWithRegister'"
         ]
@@ -320,7 +326,7 @@
       "mnemonic": "change exchange inner word",
       "advanced": true,
       "config": {
-        "name": "Install vim-exchange",
+        "name": "Enable vim-exchange",
         "lines": [
           "Plug 'tommcdo/vim-exchange'"
         ]
@@ -333,12 +339,12 @@
       ],
       "summary": "Act on an argument cia / caa",
       "details": [
-        "cia changes just the argument",
-        "caa takes the trailing comma too",
-        "Pairs with any operator — d, y"
+        "On b in send(a, b), cia changes b",
+        "caa takes the comma too",
+        "Pairs with d: daa leaves send(a)"
       ],
       "config": {
-        "name": "Install argtextobj",
+        "name": "Enable argtextobj",
         "lines": [
           "Plug 'vim-scripts/argtextobj.vim'"
         ]
@@ -357,7 +363,7 @@
       ],
       "mnemonic": "delete inner indent",
       "config": {
-        "name": "Install vim-indent-object",
+        "name": "Enable vim-indent-object",
         "lines": [
           "Plug 'michaeljsmith/vim-indent-object'"
         ]
@@ -375,7 +381,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install vim-abolish",
+        "name": "Enable vim-abolish",
         "lines": [
           "Plug 'tpope/vim-abolish'"
         ]
@@ -393,7 +399,7 @@
         "Cursor can sit anywhere in the word"
       ],
       "config": {
-        "name": "Install vim-abolish",
+        "name": "Enable vim-abolish",
         "lines": [
           "Plug 'tpope/vim-abolish'"
         ]
@@ -412,7 +418,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install targets.vim",
+        "name": "Enable targets.vim",
         "lines": [
           "Plug 'wellle/targets.vim'"
         ]
@@ -430,7 +436,7 @@
         "Any separator works, e.g. ; or |"
       ],
       "config": {
-        "name": "Install targets.vim",
+        "name": "Enable targets.vim",
         "lines": [
           "Plug 'wellle/targets.vim'"
         ]
@@ -447,7 +453,7 @@
         "vae selects it, no gg needed"
       ],
       "config": {
-        "name": "Install vim-textobj-entire",
+        "name": "Enable vim-textobj-entire",
         "lines": [
           "Plug 'kana/vim-textobj-entire'"
         ]
@@ -465,7 +471,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install vim-textobj-line",
+        "name": "Enable vim-textobj-line",
         "lines": [
           "Plug 'kana/vim-textobj-line'"
         ]
@@ -476,13 +482,14 @@
         "plugins",
         "navigation"
       ],
-      "summary": "Jump to two chars s / S",
+      "summary": "Jump to two letters s / S",
       "details": [
-        "sfo jumps forward to fo",
-        "Sfo searches backward"
+        "sfo finds fo, Sfo searches back",
+        "Takes over s and S in Normal mode",
+        "Use cl and cc for the old edits"
       ],
       "config": {
-        "name": "Install vim-sneak",
+        "name": "Enable vim-sneak",
         "lines": [
           "Plug 'justinmk/vim-sneak'"
         ]
@@ -500,7 +507,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install clever-f",
+        "name": "Enable clever-f",
         "lines": [
           "Plug 'rhysd/clever-f.vim'"
         ]
@@ -517,7 +524,7 @@
         "Also matches if/end style blocks"
       ],
       "config": {
-        "name": "Install matchit",
+        "name": "Enable matchit",
         "lines": [
           "Plug 'chrisbra/matchit'"
         ]
@@ -535,7 +542,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install vim-paragraph-motion",
+        "name": "Enable vim-paragraph-motion",
         "lines": [
           "Plug 'dbakker/vim-paragraph-motion'"
         ]
@@ -552,7 +559,7 @@
         ":NERDTreeFind shows this file there"
       ],
       "config": {
-        "name": "Install NERDTree",
+        "name": "Enable NERDTree",
         "lines": [
           "Plug 'preservim/nerdtree'"
         ]
@@ -570,7 +577,7 @@
       ],
       "mnemonic": "delete around / inner method",
       "config": {
-        "name": "Install vim-textobj-function",
+        "name": "Enable vim-textobj-function",
         "lines": [
           "Plug 'kana/vim-textobj-function'"
         ]
@@ -624,7 +631,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install indentwise",
+        "name": "Enable indentwise",
         "lines": [
           "Plug 'jeetsukumaran/vim-indentwise'"
         ]
@@ -642,7 +649,7 @@
       ],
       "advanced": true,
       "config": {
-        "name": "Install indentwise",
+        "name": "Enable indentwise",
         "lines": [
           "Plug 'jeetsukumaran/vim-indentwise'"
         ]
@@ -673,12 +680,12 @@
       ],
       "summary": "Paste an older yank p Ctrl-p",
       "details": [
-        "Ctrl-p works right after a paste",
-        "Keep pressing back, Ctrl-n forward",
-        "Both stop being k and j in Normal"
+        "After p, Ctrl-p goes back a yank",
+        "Ctrl-n goes forward again",
+        "Replaces Normal Ctrl-p/n movement"
       ],
       "config": {
-        "name": "Install YankRing",
+        "name": "Enable YankRing",
         "lines": [
           "Plug 'vim-scripts/YankRing.vim'"
         ]
@@ -695,7 +702,7 @@
         "# searches backward, n repeats"
       ],
       "config": {
-        "name": "Install visual-star-search",
+        "name": "Enable visual-star-search",
         "lines": [
           "Plug 'bronson/vim-visual-star-search'"
         ]
@@ -750,7 +757,7 @@
         "Takes over the change marks, like '["
       ],
       "config": {
-        "name": "Install vim-signature",
+        "name": "Enable vim-signature",
         "lines": [
           "Plug 'kshenoy/vim-signature'"
         ]

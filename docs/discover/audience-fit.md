@@ -31,5 +31,5 @@ Ruled out:
   (config-tips-roadmap.md)
 - Standalone `<Action>(…)` tip — ~10 tips already teach it through concrete
   maps, and `trackactionids` already says to paste the ID into one
-- Tag stack `Ctrl-t` — covered by the `Ctrl-]` tip
-- `ideaeditor+=main/chat`, keylog — unreleased
+- Tag stack `Ctrl-t` — now its own tip, since `gd` pushes the stack from 2.49.0
+- `ideaeditor+=main`, keylog — shipped in 2.48.0, but niche or nothing to press (`chat` is a tip)

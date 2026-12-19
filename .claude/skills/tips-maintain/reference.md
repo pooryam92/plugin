@@ -38,6 +38,15 @@ grep -n 'CommandModifier.BANG' $(find external/ideavim/vim-engine -name QuitComm
 
 Then read its `processCommand` to see what the base command really does.
 
+**Refresh the submodule before any truth check, not just when mining.** A
+review on a stale pin wrongly cut four valid tips, because the pin was missing
+the release they came from: `:enew` / `:vnew` (2.50.0), `gd` → `Ctrl-t`
+(2.49.0, VIM-4374), `:` `Ctrl-f` and `:actionlist` Enter (2.49.0). On a stale
+pin, a shipped feature looks absent or still sits under `## To Be Released`.
+Compare the pin to the Marketplace's latest version first. The submodule is
+shallow, so `tag --contains` comes back empty. Prove a feature shipped with
+`git show <tag>:<file>` instead.
+
 **Option-backed `config`:** check the value isn't already the default — a
 button that appends IdeaVim's default ships a no-op and costs trust in Apply.
 `wrapscan`, `ideamarks` and `ideawrite=all` all shipped that way, and `set
@@ -164,7 +173,8 @@ tree: [IdeaVim wiki](https://github.com/JetBrains/ideavim/wiki).
 ### The `config` field
 
 `{ "name": "<button label>", "lines": ["<rc line>", …] }`. `name` is the button
-label verbatim — set it **only when it's a meaningful label**; omit it and the
+label verbatim — `Enable <plugin>` for a `Plug` line, since IdeaVim bundles
+every emulated plugin and nothing is installed. Set it **only when it's a meaningful label**; omit it and the
 button reads a generic `Apply`, which is fine. The legacy array form
 (`"config": ["<line>", …]`) is still accepted — don't convert it to the object
 form just to add a `name`; a labelless `Apply` is not a defect to clean up.
@@ -174,7 +184,7 @@ form just to add a `name`; a labelless `Apply` is not a defect to clean up.
   "category": ["plugins", "editing"],
   "summary": "Add surroundings ysiw)",
   "details": ["ys, then a motion, then a pair", "ys$\" quotes to end of line"],
-  "config": { "name": "Install vim-surround", "lines": ["Plug 'tpope/vim-surround'"] }
+  "config": { "name": "Enable vim-surround", "lines": ["Plug 'tpope/vim-surround'"] }
 }
 ```
 

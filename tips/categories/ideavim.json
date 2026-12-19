@@ -6,16 +6,16 @@
         "options",
         "registers"
       ],
-      "summary": "Yank to the OS clipboard by default",
+      "summary": "Use the OS clipboard by default",
       "details": [
         "y and p now use the OS clipboard",
-        "Copy in a browser, p pastes it"
+        "Copy in a browser, p pastes it",
+        "dd and c overwrite it too"
       ],
       "config": {
         "name": "Enable OS clipboard",
         "lines": [
-          "set clipboard+=unnamedplus",
-          "set clipboard+=ideaput"
+          "set clipboard+=unnamedplus"
         ]
       }
     },
@@ -51,7 +51,7 @@
       "summary": "Run any IDE action with :action",
       "details": [
         ":action ReformatCode reformats now",
-        ":actionlist format finds more IDs",
+        ":actionlist format, Enter on one runs it",
         "Tab after :action cycles matching IDs"
       ]
     },
@@ -72,18 +72,13 @@
         "options",
         "mappings"
       ],
-      "summary": "Show action IDs with trackactionids",
+      "summary": "Discover an IDE action ID",
       "details": [
-        "Run any IDE action: its ID pops up",
-        "Paste it into <Action>(ID) maps"
+        ":set ideatrackactionids, run an action",
+        "Its ID pops up for <Action>(ID) maps",
+        ":set noideatrackactionids stops it"
       ],
-      "advanced": true,
-      "config": {
-        "name": "Enable trackactionids",
-        "lines": [
-          "set trackactionids"
-        ]
-      }
+      "advanced": true
     },
     {
       "category": [
@@ -194,24 +189,6 @@
         "name": "Map quick-fix",
         "lines": [
           "nmap ga <Action>(ShowIntentionActions)"
-        ]
-      }
-    },
-    {
-      "category": [
-        "ideavim",
-        "editing"
-      ],
-      "summary": "Rename a symbol everywhere gR",
-      "details": [
-        "Type the new name right in place",
-        "Same as Shift-F6, no chord needed"
-      ],
-      "mnemonic": "go rename",
-      "config": {
-        "name": "Map rename",
-        "lines": [
-          "nmap gR <Action>(RenameElement)"
         ]
       }
     },
@@ -371,6 +348,24 @@
         "name": "Map cross-split move",
         "lines": [
           "nmap <C-w>m <Action>(MoveEditorToOppositeTabGroup)"
+        ]
+      }
+    },
+    {
+      "category": [
+        "ideavim",
+        "editing"
+      ],
+      "summary": "Rename a symbol everywhere gR",
+      "details": [
+        "Type the new name right in place",
+        "Same as Shift-F6, no chord needed"
+      ],
+      "mnemonic": "go rename",
+      "config": {
+        "name": "Map rename",
+        "lines": [
+          "nmap gR <Action>(RenameElement)"
         ]
       }
     }

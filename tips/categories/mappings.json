@@ -20,6 +20,18 @@
       "details": [
         ":iab teh the, then press Enter",
         "Typing teh then Space gives the"
+      ],
+      "advanced": true
+    },
+    {
+      "category": [
+        "mappings",
+        "ideavim"
+      ],
+      "summary": "Check a key's mapping with :nmap",
+      "details": [
+        ":nmap gi lists every gi mapping",
+        "Nothing listed? gi is the built-in"
       ]
     }
   ]

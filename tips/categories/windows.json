@@ -129,7 +129,8 @@
       "details": [
         "Closes the other tabs in this split",
         "Same as the IDE's Close Other Tabs"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [

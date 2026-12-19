@@ -52,8 +52,9 @@
       ],
       "summary": "Erase in : Ctrl-w / Ctrl-u",
       "details": [
-        "Ctrl-w deletes a word back",
-        "Ctrl-u clears the whole line"
+        "Ctrl-w erases a word to the left",
+        "Ctrl-u erases back to the start",
+        "Text to the right stays put"
       ],
       "mode": "command"
     },
@@ -78,6 +79,18 @@
         "Edit a line, press Enter to run it",
         "q/ does the same for searches"
       ],
+      "advanced": true
+    },
+    {
+      "category": [
+        "cmdline"
+      ],
+      "summary": "Fix a long command with Ctrl-f",
+      "details": [
+        "Mid :%s/…, Ctrl-f opens it in a window",
+        "Fix it with Normal motions, Enter runs it"
+      ],
+      "mode": "command",
       "advanced": true
     },
     {
@@ -112,7 +125,8 @@
       "details": [
         ":!git status shows its output",
         "Runs in the project root"
-      ]
+      ],
+      "advanced": true
     },
     {
       "category": [
