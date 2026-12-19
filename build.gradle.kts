@@ -1,6 +1,7 @@
 import org.jetbrains.changelog.Changelog
 import org.jetbrains.changelog.markdownToHTML
 import org.jetbrains.intellij.platform.gradle.TestFrameworkType
+import org.jetbrains.intellij.platform.gradle.tasks.VerifyPluginTask.FailureLevel
 import org.gradle.api.tasks.testing.Test
 
 plugins {
@@ -137,6 +138,14 @@ intellijPlatform {
     }
 
     pluginVerification {
+        failureLevel.set(
+            failureLevel.get() + listOf(
+                FailureLevel.COMPATIBILITY_WARNINGS,
+                FailureLevel.DEPRECATED_API_USAGES,
+                FailureLevel.SCHEDULED_FOR_REMOVAL_API_USAGES,
+                FailureLevel.EXPERIMENTAL_API_USAGES,
+            )
+        )
         ides {
             recommended()
         }
